@@ -8,9 +8,8 @@
   {
     "id": "nanofab",
     "title": "CU Nanofab",
-    "url": "https://nanofab.barrylab.ca",
-    "status": "building",
-    "current": "https://carleton.ca/nanofab/"
+    "url": "http://nanofab.barrylab.ca",
+    "status": "live"
   },
   {
     "id": "alp",
