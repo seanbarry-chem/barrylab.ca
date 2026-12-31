@@ -28,3 +28,7 @@ GitHub pauses the daily build after 60 days without a commit to this repository.
 5. Tick Enforce HTTPS once the certificate is issued.
 
 Each other subdomain has its own repository, a custom domain set there first, then a `CNAME` to `seanbarry-chem.github.io`. Don't use a wildcard (`*`) record.
+
+## Logo
+
+The wordmark and icons in `src/` are the shared Barry Lab brand files. Use them unchanged, and replace them on every barrylab.ca site together.

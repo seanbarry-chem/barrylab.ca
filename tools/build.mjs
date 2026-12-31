@@ -62,5 +62,5 @@ const html = read('src/index.html')
   .replace('<!--YEAR-->', () => String(new Date().getFullYear()));
 fs.mkdirSync(new URL('_site/', root), { recursive: true });
 fs.writeFileSync(new URL('_site/index.html', root), html);
-for (const f of ['style.css', 'app.js', 'favicon.svg']) fs.copyFileSync(new URL('src/' + f, root), new URL('_site/' + f, root));
+for (const f of ['style.css', 'app.js', 'wordmark-light.svg', 'icon.svg', 'favicon-32.png', 'apple-touch-icon.png']) fs.copyFileSync(new URL('src/' + f, root), new URL('_site/' + f, root));
 console.log(`built ${sites.length} layers`);
