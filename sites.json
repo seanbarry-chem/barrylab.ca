@@ -4,59 +4,14 @@
     "title": "Group",
     "url": "https://group.barrylab.ca",
     "status": "building",
-    "current": "https://carleton.ca/barrylab/",
-    "pages": [
-      {
-        "title": "People",
-        "current": "https://carleton.ca/barrylab/group-2/",
-        "path": "#people"
-      },
-      {
-        "title": "Research",
-        "current": "https://carleton.ca/barrylab/research/",
-        "path": "research.html"
-      },
-      {
-        "title": "Publications",
-        "current": "https://carleton.ca/barrylab/publications/",
-        "path": "publications.html"
-      },
-      {
-        "title": "Collaborators",
-        "current": "https://carleton.ca/barrylab/collaborators/",
-        "path": "collaborators.html"
-      },
-      {
-        "title": "Contact",
-        "current": "https://carleton.ca/barrylab/contact/",
-        "path": "contact.html"
-      }
-    ]
+    "current": "https://carleton.ca/barrylab/"
   },
   {
     "id": "nanofab",
     "title": "CU Nanofab",
     "url": "https://nanofab.barrylab.ca",
     "status": "building",
-    "current": "https://carleton.ca/nanofab/",
-    "pages": [
-      {
-        "title": "The facility",
-        "current": "https://carleton.ca/nanofab/about/"
-      },
-      {
-        "title": "Services",
-        "current": "https://carleton.ca/nanofab/services/"
-      },
-      {
-        "title": "Rates",
-        "current": "https://carleton.ca/nanofab/rates/"
-      },
-      {
-        "title": "Contact",
-        "current": "https://carleton.ca/nanofab/contact/"
-      }
-    ]
+    "current": "https://carleton.ca/nanofab/"
   },
   {
     "id": "alp",

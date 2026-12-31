@@ -35,8 +35,7 @@ const item = s => {
   const home = live ? s.url : s.current;
   const name = esc(s.title);
   const inside = (catalog[s.id] || []).map(c =>
-    `<li><span class="n">${c.n}</span><span>${link(live && at(c.href), esc(c.title))}</span></li>`).join('') ||
-    (s.pages || []).map(p => `<li>${link(live && p.path ? at(p.path) : p.current, esc(p.title))}</li>`).join('');
+    `<li><span class="n">${c.n}</span><span>${link(live && at(c.href), esc(c.title))}</span></li>`).join('');
   // A site with no address yet shows its status, and its whole row opens the list.
   const note = home ? '' : `<span class="note">${STATUS[s.status]}</span>`;
   const label = home ? `<a class="name" href="${esc(home)}">${name}</a>` : `<span class="name">${name}</span>`;
