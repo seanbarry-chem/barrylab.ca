@@ -1,27 +1,22 @@
 /* The landing page only. Shared type and colours are in barrylab.css. */
-body{min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:clamp(28px,5vh,64px) 20px 18px;text-align:center}
-h1 img{display:block;width:clamp(230px,27vw,340px);height:auto}
-main{width:100%;max-width:1120px;margin-top:clamp(28px,5vh,56px)}
+body{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(36px,8vh,84px);padding:32px 20px 48px;text-align:center}
+h1 img{display:block;width:clamp(240px,32vw,420px);height:auto}
 
-.frames{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
-.frame{position:relative;display:flex;flex-direction:column;min-height:200px;padding:34px 22px 28px;border:3px solid var(--black);transition:background .25s,color .25s}
-.frame h2{font-size:clamp(23px,2.2vw,29px)}
-.frame p,.frame ul{margin-top:14px;line-height:1.35}
-.frame a{text-decoration-color:var(--grey-50)}
-.whole{text-decoration:none}
-.whole::after{content:"";position:absolute;inset:0}
-.whole:focus-visible{outline:0}
-.whole:focus-visible::after{outline:3px solid var(--red);outline-offset:5px}
-.frame:has(.whole:hover){background:var(--black);color:var(--white)}
-ul{padding:0;list-style:none}
-li{padding-block:4px}
-small{display:block;font-size:16px;color:var(--grey-70)}
+.frames{width:100%;max-width:1200px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.frame{height:210px;background:var(--red);color:var(--white);transition:background .25s}
+.frame:hover,.frame:focus-within{background:var(--black)}
+h2{font-size:clamp(25px,2.1vw,30px);white-space:nowrap;font-variant-caps:small-caps;letter-spacing:.01em}
+h2 a,summary{display:grid;place-items:center;height:100%;padding:16px 10px;text-decoration:none!important}
+h2 a:focus-visible,summary:focus-visible{outline-offset:5px}
 
-.intro{max-width:40em;margin:clamp(26px,4vh,46px) auto 0}
-.intro p+p{margin-top:.7em}
-footer{margin-top:auto;padding-top:24px;font-size:16px;color:var(--grey-70)}
+/* The texts box opens to list the books, without changing size */
+summary{height:210px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+[open]>summary{height:76px;padding-top:26px}
+.frame ul{padding:0;list-style:none;font-size:20px;font-weight:700;line-height:1.3}
+.frame li{padding-block:5px}
 
-/* The logo first, then the frames one by one, then the text.
+/* The logo first, then the boxes one by one.
    Without this animation, everything is simply there. */
 @media(prefers-reduced-motion:no-preference){
   .fade{animation:fade 1.1s ease-out backwards}
@@ -29,11 +24,11 @@ footer{margin-top:auto;padding-top:24px;font-size:16px;color:var(--grey-70)}
   .frame:nth-child(1){animation-delay:1.3s}
   .frame:nth-child(2){animation-delay:1.8s}
   .frame:nth-child(3){animation-delay:2.3s}
-  .intro,footer{animation-delay:3s!important}
 }
 @keyframes fade{from{opacity:0}}
 
-@media(max-width:800px){
-  .frames{grid-template-columns:minmax(0,1fr);gap:18px;max-width:440px;margin:auto}
-  .frame{min-height:130px;padding:22px 18px}
+@media(max-width:1080px){
+  .frames{grid-template-columns:minmax(0,1fr);gap:18px;max-width:440px}
+  .frame,summary{height:130px}
+  .frame[open]{height:210px}
 }
