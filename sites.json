@@ -2,9 +2,8 @@
   {
     "id": "group",
     "title": "Group",
-    "url": "https://group.barrylab.ca",
-    "status": "building",
-    "current": "https://carleton.ca/barrylab/"
+    "url": "http://group.barrylab.ca",
+    "status": "live"
   },
   {
     "id": "nanofab",
