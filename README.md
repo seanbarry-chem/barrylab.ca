@@ -1,12 +1,12 @@
 # barrylab.ca
 
-The front page of the Barry Lab sites: a short white header, then one grey panel per site. Plain HTML, built by one Node script with no packages. GitHub Pages rebuilds it on every push to `main` and once a day.
+The front page of the Barry Lab sites: a menu of every site on the left, with the group's introduction beside it. Plain HTML, built by one Node script with no packages. GitHub Pages rebuilds it on every push to `main` and once a day.
 
 ## Change what it shows
 
-The text and links are in `sites.json`. The panel layout and greys are in `src/style.css`.
+The menu is in `sites.json`, in the order it appears. The introduction is in `src/index.html`.
 
-- **Add a site:** copy an entry and change `id`, `title`, `url`, `status` and `about`. Then give the new `id` a place in `grid-template-areas` and a grey in `src/style.css`, for example by taking over one of the empty panels `a`, `b` or `c`. Do it in both the wide and the narrow layout.
+- **Add a site:** copy an entry and change `id`, `title`, `url` and `status`. Nothing else is needed.
 - **Launch a site:** change its `status` from `building` to `live`. Its address and chapters become links. For entries in `pages`, also add a `path`, such as `"path": "people/"`.
 - **`status`** is `live`, `building` or `planned`.
 - **`index`: "search.json"** marks a Quarto book. Once it is live, its chapter list is read from the book at every build, so new chapters appear within a day. If the book can't be reached, the saved list in `catalog.json` is used.
@@ -31,7 +31,7 @@ Each other subdomain has its own repository, a custom domain set there first, th
 
 ## Shared look
 
-`src/barrylab.css` holds the type, colours, header and footer that every barrylab.ca site shares.
+`src/barrylab.css` holds the whole look: the type, colours, menu, header and footer that every barrylab.ca site shares.
 
 ## Logo
 

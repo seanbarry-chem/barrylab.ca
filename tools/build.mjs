@@ -29,24 +29,28 @@ fs.writeFileSync(new URL('catalog.json', root), JSON.stringify(catalog, null, 1)
 
 const link = (href, text) => href ? `<a href="${esc(href)}">${text}</a>` : text;
 
-const panel = s => {
+const item = s => {
   const live = s.status === 'live';
   const at = path => new URL(path, s.url + '/').href;
-  const chapters = (catalog[s.id] || []).map(c =>
-    `<li><span class="n">${c.n}</span><span>${link(live && at(c.href), esc(c.title))}</span></li>`).join('');
-  const pages = (s.pages || []).map(p =>
-    `<li>${link(live && p.path ? at(p.path) : p.current, esc(p.title))}</li>`).join('');
-  return `<section class="panel" id="${s.id}">
-<h2 class="ruled">${link(live ? s.url : s.current, esc(s.title))}</h2>
-<p class="where">${new URL(s.url).host}${live ? '' : ' | ' + STATUS[s.status]}</p>
-<p class="about">${esc(s.about)}</p>
-${chapters ? `<ol class="list">${chapters}</ol>` : pages ? `<ul class="list pages">${pages}</ul>` : ''}</section>`;
+  const home = live ? s.url : s.current;
+  const name = esc(s.title);
+  const inside = (catalog[s.id] || []).map(c =>
+    `<li><span class="n">${c.n}</span><span>${link(live && at(c.href), esc(c.title))}</span></li>`).join('') ||
+    (s.pages || []).map(p => `<li>${link(live && p.path ? at(p.path) : p.current, esc(p.title))}</li>`).join('');
+  // A site with no address yet shows its status, and its whole row opens the list.
+  const note = home ? '' : `<span class="note">${STATUS[s.status]}</span>`;
+  const label = home ? `<a class="name" href="${esc(home)}">${name}</a>` : `<span class="name">${name}</span>`;
+  if (!inside) return `<li class="top" id="${s.id}">${label}${note}</li>`;
+  const list = `<ul class="in">${inside}</ul>`;
+  return `<li class="top" id="${s.id}">` + (home
+    ? `${label}<details><summary class="plus" aria-label="Pages in ${name}"></summary>${list}</details>`
+    : `<details><summary>${label}${note}<span class="plus"></span></summary>${list}</details>`) + '</li>';
 };
 
 const html = read('src/index.html')
-  .replace('<!--PANELS-->', () => sites.map(panel).join('\n') + '\n<div class="a"></div><div class="b"></div><div class="c"></div>')
+  .replace('<!--MENU-->', () => sites.map(item).join('\n'))
   .replace('<!--YEAR-->', () => String(new Date().getFullYear()));
 fs.mkdirSync(new URL('_site/', root), { recursive: true });
 fs.writeFileSync(new URL('_site/index.html', root), html);
-for (const f of ['barrylab.css', 'style.css', 'logo-light.svg', 'wordmark-light.svg', 'icon.svg', 'favicon-32.png', 'apple-touch-icon.png']) fs.copyFileSync(new URL('src/' + f, root), new URL('_site/' + f, root));
-console.log(`built ${sites.length} panels`);
+for (const f of ['barrylab.css', 'wordmark-light.svg', 'icon.svg', 'favicon-32.png', 'apple-touch-icon.png']) fs.copyFileSync(new URL('src/' + f, root), new URL('_site/' + f, root));
+console.log(`built ${sites.length} menu items`);
