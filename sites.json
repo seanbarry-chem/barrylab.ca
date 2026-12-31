@@ -1,0 +1,52 @@
+[
+  {
+    "id": "group",
+    "title": "The research group",
+    "url": "https://group.barrylab.ca",
+    "status": "building",
+    "current": "https://carleton.ca/barrylab/",
+    "about": "Who we are and what we make: precursors and processes for atomic layer deposition, with the mechanisms behind them.",
+    "pages": [
+      { "title": "People", "current": "https://carleton.ca/barrylab/people/" },
+      { "title": "Publications", "current": "https://carleton.ca/barrylab/publications/" },
+      { "title": "Teaching", "current": "https://carleton.ca/barrylab/teaching/" }
+    ]
+  },
+  {
+    "id": "nanofab",
+    "title": "Nanofab",
+    "url": "https://nanofab.barrylab.ca",
+    "status": "building",
+    "current": "https://carleton.ca/nanofab/",
+    "about": "Carleton's fabrication lab, shared by Science and Engineering. It makes and tests thin films for academic and industrial partners.",
+    "pages": [
+      { "title": "The facility", "current": "https://carleton.ca/nanofab/about/" },
+      { "title": "Services", "current": "https://carleton.ca/nanofab/services/" },
+      { "title": "Rates", "current": "https://carleton.ca/nanofab/rates/" },
+      { "title": "Contact", "current": "https://carleton.ca/nanofab/contact/" }
+    ]
+  },
+  {
+    "id": "inorganic",
+    "title": "Inorganic chemistry",
+    "url": "https://inorganic.barrylab.ca",
+    "status": "building",
+    "about": "Structure and Bonding, a free interactive textbook. It runs from elements and ions through symmetry to molecular orbitals and spectroscopy.",
+    "index": "search.json"
+  },
+  {
+    "id": "alp",
+    "title": "Atomic layer processing",
+    "url": "https://atomiclayerprocessing.ca",
+    "status": "live",
+    "about": "A free interactive textbook on depositing and etching films one atomic layer at a time, for graduate students and researchers.",
+    "index": "search.json"
+  },
+  {
+    "id": "organometallics",
+    "title": "Organometallics",
+    "url": "https://organometallics.barrylab.ca",
+    "status": "planned",
+    "about": "A textbook that hasn't been written yet. Its chapters will appear here as they are published."
+  }
+]

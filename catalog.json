@@ -1,0 +1,550 @@
+{
+ "inorganic": [
+  {
+   "n": 1,
+   "title": "Elements, Ions, and Oxidation States",
+   "href": "chapters/01-elements-and-ions.html",
+   "sections": [
+    {
+     "title": "Which ions form",
+     "href": "chapters/01-elements-and-ions.html#sec-which-ions"
+    },
+    {
+     "title": "Ion size and charge density",
+     "href": "chapters/01-elements-and-ions.html#sec-size-charge"
+    },
+    {
+     "title": "Oxidation state, ionic charge, and formal charge",
+     "href": "chapters/01-elements-and-ions.html#sec-oxidation-states"
+    },
+    {
+     "title": "Common oxidation states and the inert pair effect",
+     "href": "chapters/01-elements-and-ions.html#sec-common-inert"
+    },
+    {
+     "title": "Naming salts, oxyanions, acids, and molecular compounds",
+     "href": "chapters/01-elements-and-ions.html#sec-simple-names"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Naming Coordination Compounds",
+   "href": "chapters/02-naming-complexes.html",
+   "sections": [
+    {
+     "title": "Naming complexes: ligand order and the “-ate” ending",
+     "href": "chapters/02-naming-complexes.html#sec-nomenclature"
+    },
+    {
+     "title": "Attachment: denticity, bridges, and ambidentate ligands",
+     "href": "chapters/02-naming-complexes.html#sec-attachment"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Electron Counting",
+   "href": "chapters/03-electron-counting.html",
+   "sections": [
+    {
+     "title": "The 18-electron rule",
+     "href": "chapters/03-electron-counting.html#sec-18e"
+    },
+    {
+     "title": "The 16-electron rule and square-planar d8 complexes",
+     "href": "chapters/03-electron-counting.html#sec-16e"
+    },
+    {
+     "title": "When the rules are broken",
+     "href": "chapters/03-electron-counting.html#sec-exceptions"
+    },
+    {
+     "title": "Ate complexes: in names and in reactivity",
+     "href": "chapters/03-electron-counting.html#sec-ate"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Coordination Number and Geometry",
+   "href": "chapters/04-coordination-geometry.html",
+   "sections": [
+    {
+     "title": "CN 2 and 3: linear, trigonal planar, and trigonal pyramidal",
+     "href": "chapters/04-coordination-geometry.html#sec-cn23"
+    },
+    {
+     "title": "CN 4: tetrahedral and square planar",
+     "href": "chapters/04-coordination-geometry.html#sec-cn4"
+    },
+    {
+     "title": "Square planar two ways: VSEPR and d8 complexes",
+     "href": "chapters/04-coordination-geometry.html#sec-sq-two-ways"
+    },
+    {
+     "title": "CN 5: trigonal bipyramidal and square pyramidal",
+     "href": "chapters/04-coordination-geometry.html#sec-cn5"
+    },
+    {
+     "title": "CN 6: octahedral",
+     "href": "chapters/04-coordination-geometry.html#sec-cn6"
+    },
+    {
+     "title": "Higher coordination numbers (7–9) and the f block",
+     "href": "chapters/04-coordination-geometry.html#sec-cn-high"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Isomerism",
+   "href": "chapters/05-isomerism.html",
+   "sections": [
+    {
+     "title": "Geometric isomers: cis/trans and fac/mer",
+     "href": "chapters/05-isomerism.html#sec-geometric-isomers"
+    },
+    {
+     "title": "Optical isomers: octahedral and tetrahedral enantiomers",
+     "href": "chapters/05-isomerism.html#sec-optical-isomers"
+    },
+    {
+     "title": "Counting isomers systematically",
+     "href": "chapters/05-isomerism.html#sec-counting-isomers"
+    },
+    {
+     "title": "Chelate rings: Δ/Λ and δ/λ",
+     "href": "chapters/05-isomerism.html#sec-delta-lambda"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Thermodynamics of Complexes",
+   "href": "chapters/06-thermodynamics.html",
+   "sections": [
+    {
+     "title": "Hard and soft acids and bases",
+     "href": "chapters/06-thermodynamics.html#sec-hsab"
+    },
+    {
+     "title": "Ligand basicity and stability",
+     "href": "chapters/06-thermodynamics.html#sec-basicity"
+    },
+    {
+     "title": "The chelate effect and ring size",
+     "href": "chapters/06-thermodynamics.html#sec-chelate-effect"
+    },
+    {
+     "title": "Steric effects",
+     "href": "chapters/06-thermodynamics.html#sec-steric"
+    },
+    {
+     "title": "The Irving–Williams series",
+     "href": "chapters/06-thermodynamics.html#sec-irving-williams"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Symmetry and Point Groups",
+   "href": "chapters/07-symmetry.html",
+   "sections": [
+    {
+     "title": "Finding the point group",
+     "href": "chapters/07-symmetry.html#sec-point-group"
+    },
+    {
+     "title": "Worked examples",
+     "href": "chapters/07-symmetry.html#sec-pg-examples"
+    },
+    {
+     "title": "Symmetry operations as matrices",
+     "href": "chapters/07-symmetry.html#sec-sym-matrices"
+    },
+    {
+     "title": "What symmetry predicts directly: polarity and chirality",
+     "href": "chapters/07-symmetry.html#sec-polarity-chirality"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Group Theory and Character Tables",
+   "href": "chapters/08-group-theory.html",
+   "sections": [
+    {
+     "title": "Matrix representations",
+     "href": "chapters/08-group-theory.html#sec-gt-representations"
+    },
+    {
+     "title": "Reducible and irreducible representations",
+     "href": "chapters/08-group-theory.html#sec-irreducible"
+    },
+    {
+     "title": "Reading a character table",
+     "href": "chapters/08-group-theory.html#sec-char-table"
+    },
+    {
+     "title": "Orthogonality and the reduction formula",
+     "href": "chapters/08-group-theory.html#sec-orthogonality"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Crystal Field Theory",
+   "href": "chapters/09-crystal-field.html",
+   "sections": [
+    {
+     "title": "High spin and low spin",
+     "href": "chapters/09-crystal-field.html#sec-spin-states"
+    },
+    {
+     "title": "Crystal field stabilization energy",
+     "href": "chapters/09-crystal-field.html#sec-cfse"
+    },
+    {
+     "title": "Evidence for the crystal field",
+     "href": "chapters/09-crystal-field.html#sec-cf-evidence"
+    },
+    {
+     "title": "The spectrochemical series and trends in Δo",
+     "href": "chapters/09-crystal-field.html#sec-spectrochemical"
+    },
+    {
+     "title": "Other geometries",
+     "href": "chapters/09-crystal-field.html#sec-cf-geometries"
+    },
+    {
+     "title": "The Jahn–Teller effect",
+     "href": "chapters/09-crystal-field.html#sec-jahn-teller"
+    },
+    {
+     "title": "What crystal field theory cannot explain",
+     "href": "chapters/09-crystal-field.html#sec-cf-limits"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Building Molecular Orbital Diagrams",
+   "href": "chapters/13-mo-diagrams.html",
+   "sections": [
+    {
+     "title": "Diatomic molecules",
+     "href": "chapters/13-mo-diagrams.html#sec-diatomics"
+    },
+    {
+     "title": "Two ways to build SALCs",
+     "href": "chapters/13-mo-diagrams.html#sec-salc-methods"
+    },
+    {
+     "title": "The general recipe, with water as the worked example",
+     "href": "chapters/13-mo-diagrams.html#sec-mo-recipe"
+    },
+    {
+     "title": "Worked example: methane",
+     "href": "chapters/13-mo-diagrams.html#sec-mo-methane"
+    },
+    {
+     "title": "Adding π orbitals: carbonate and benzene",
+     "href": "chapters/13-mo-diagrams.html#sec-pi-systems"
+    },
+    {
+     "title": "Application: why monomeric Al(CH3)3 is a Lewis acid",
+     "href": "chapters/13-mo-diagrams.html#sec-mo-tma"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Molecular Orbitals of Metal Complexes",
+   "href": "chapters/14-mo-complexes.html",
+   "sections": [
+    {
+     "title": "π donors, π acceptors, and the spectrochemical series",
+     "href": "chapters/14-mo-complexes.html#sec-mo-pi"
+    },
+    {
+     "title": "Tetrahedral complexes",
+     "href": "chapters/14-mo-complexes.html#sec-mo-td"
+    },
+    {
+     "title": "Square-planar complexes",
+     "href": "chapters/14-mo-complexes.html#sec-mo-sqp"
+    },
+    {
+     "title": "Linear, trigonal planar, and trigonal bipyramidal complexes",
+     "href": "chapters/14-mo-complexes.html#sec-mo-other"
+    },
+    {
+     "title": "The 18- and 16-electron rules revisited",
+     "href": "chapters/14-mo-complexes.html#sec-mo-electron-rules"
+    },
+    {
+     "title": "Metal–metal bonds: σ, π, and δ",
+     "href": "chapters/14-mo-complexes.html#sec-mo-mm"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Symmetry and Molecular Motion",
+   "href": "chapters/15-molecular-motion.html",
+   "sections": [
+    {
+     "title": "The reducible representation for all motion",
+     "href": "chapters/15-molecular-motion.html#sec-gamma-3n"
+    },
+    {
+     "title": "Separating translation, rotation, and vibration",
+     "href": "chapters/15-molecular-motion.html#sec-separate-motion"
+    },
+    {
+     "title": "IR and Raman activity from the character table",
+     "href": "chapters/15-molecular-motion.html#sec-ir-raman"
+    },
+    {
+     "title": "Stretches, bends, and other deformations",
+     "href": "chapters/15-molecular-motion.html#sec-internal-coords"
+    },
+    {
+     "title": "Worked example: carbonate (D3h)",
+     "href": "chapters/15-molecular-motion.html#sec-co3-modes"
+    },
+    {
+     "title": "Using it: CO stretches and isomers",
+     "href": "chapters/15-molecular-motion.html#sec-co-stretch"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Microstates and Term Symbols",
+   "href": "chapters/16-term-symbols.html",
+   "sections": [
+    {
+     "title": "Russell–Saunders coupling",
+     "href": "chapters/16-term-symbols.html#sec-russell-saunders"
+    },
+    {
+     "title": "Counting and charting microstates",
+     "href": "chapters/16-term-symbols.html#sec-microstates"
+    },
+    {
+     "title": "Term symbols and Hund’s rules for the ground state",
+     "href": "chapters/16-term-symbols.html#sec-hund"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Ligand Field Spectroscopy",
+   "href": "chapters/17-ligand-field-spectroscopy.html",
+   "sections": [
+    {
+     "title": "Selection rules and how they are relaxed",
+     "href": "chapters/17-ligand-field-spectroscopy.html#sec-selection-rules"
+    },
+    {
+     "title": "Correlation diagrams",
+     "href": "chapters/17-ligand-field-spectroscopy.html#sec-correlation"
+    },
+    {
+     "title": "Tanabe–Sugano diagrams: finding Δo and B",
+     "href": "chapters/17-ligand-field-spectroscopy.html#sec-tanabe-sugano"
+    },
+    {
+     "title": "Tetrahedral and lower-symmetry complexes",
+     "href": "chapters/17-ligand-field-spectroscopy.html#sec-td-lower"
+    },
+    {
+     "title": "Band widths: vibrations, spin–orbit coupling, and the Jahn–Teller effect",
+     "href": "chapters/17-ligand-field-spectroscopy.html#sec-band-widths"
+    },
+    {
+     "title": "Charge-transfer bands: LMCT and MLCT",
+     "href": "chapters/17-ligand-field-spectroscopy.html#sec-charge-transfer"
+    }
+   ]
+  }
+ ],
+ "alp": [
+  {
+   "n": 1,
+   "title": "Introduction to Atomic Layer Processing",
+   "href": "chapters/01-introduction.html",
+   "sections": [
+    {
+     "title": "What is atomic layer processing?",
+     "href": "chapters/01-introduction.html#sec-what-is-alp"
+    },
+    {
+     "title": "Vocabulary",
+     "href": "chapters/01-introduction.html#sec-vocabulary"
+    },
+    {
+     "title": "History of atomic layer deposition",
+     "href": "chapters/01-introduction.html#sec-history-ald"
+    },
+    {
+     "title": "History of molecular layer deposition",
+     "href": "chapters/01-introduction.html#sec-history-mld"
+    },
+    {
+     "title": "History of atomic layer etching",
+     "href": "chapters/01-introduction.html#sec-history-ale"
+    },
+    {
+     "title": "Two meanings of \"ALE\"",
+     "href": "chapters/01-introduction.html#two-meanings-of-ale"
+    },
+    {
+     "title": "History of area-selective deposition",
+     "href": "chapters/01-introduction.html#sec-history-asd"
+    },
+    {
+     "title": "Atomic layer processing today",
+     "href": "chapters/01-introduction.html#sec-convergence"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Fundamentals of Atomic Layer Processing",
+   "href": "chapters/01b-fundamentals.html",
+   "sections": [
+    {
+     "title": "Saturation and surface kinetics",
+     "href": "chapters/01b-fundamentals.html#sec-saturation"
+    },
+    {
+     "title": "Ligands",
+     "href": "chapters/01b-fundamentals.html#sec-ligands"
+    },
+    {
+     "title": "Precursors",
+     "href": "chapters/01b-fundamentals.html#sec-precursors"
+    },
+    {
+     "title": "Thermolysis and thermal characterization",
+     "href": "chapters/01b-fundamentals.html#sec-thermolysis"
+    },
+    {
+     "title": "Surface reaction mechanisms",
+     "href": "chapters/01b-fundamentals.html#sec-mechanisms"
+    },
+    {
+     "title": "Surfaces and nucleation sites",
+     "href": "chapters/01b-fundamentals.html#sec-surfaces"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Atomic Layer Deposition",
+   "href": "chapters/02-ald-fundamentals.html",
+   "sections": [
+    {
+     "title": "The model system: trimethylaluminum and water",
+     "href": "chapters/02-ald-fundamentals.html#sec-tma-model"
+    },
+    {
+     "title": "Thermal and plasma-enhanced ALD",
+     "href": "chapters/02-ald-fundamentals.html#sec-thermal-peald"
+    },
+    {
+     "title": "Growth per cycle and initial growth",
+     "href": "chapters/02-ald-fundamentals.html#sec-gpc"
+    },
+    {
+     "title": "Uniformity and conformality",
+     "href": "chapters/02-ald-fundamentals.html#sec-conformality"
+    },
+    {
+     "title": "Developing an ALD process",
+     "href": "chapters/02-ald-fundamentals.html#sec-process-development"
+    },
+    {
+     "title": "ALD processes: worked mechanisms",
+     "href": "chapters/02-ald-fundamentals.html#sec-ald-processes"
+    },
+    {
+     "title": "Limitations of ALD",
+     "href": "chapters/02-ald-fundamentals.html#sec-ald-limitations"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Molecular Layer Deposition",
+   "href": "chapters/03-mld.html",
+   "sections": [
+    {
+     "title": "Principles of MLD",
+     "href": "chapters/03-mld.html#sec-mld-principles"
+    },
+    {
+     "title": "When the Sauerbrey model fails",
+     "href": "chapters/03-mld.html#when-the-sauerbrey-model-fails"
+    },
+    {
+     "title": "MLD processes: worked mechanisms",
+     "href": "chapters/03-mld.html#sec-mld-processes"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Atomic Layer Etching",
+   "href": "chapters/04-ale.html",
+   "sections": [
+    {
+     "title": "Principles of ALE",
+     "href": "chapters/04-ale.html#sec-ale-principles"
+    },
+    {
+     "title": "Watch the mass during each step",
+     "href": "chapters/04-ale.html#watch-the-mass-during-each-step"
+    },
+    {
+     "title": "Etching oxides",
+     "href": "chapters/04-ale.html#sec-ale-oxides"
+    },
+    {
+     "title": "Thermal ALE as precursor chemistry read backwards",
+     "href": "chapters/04-ale.html#thermal-ale-as-precursor-chemistry-read-backwards"
+    },
+    {
+     "title": "Etching metals and other non-oxides",
+     "href": "chapters/04-ale.html#sec-ale-metals"
+    },
+    {
+     "title": "Why the oxidation depth matters: Cu and Hhfac",
+     "href": "chapters/04-ale.html#why-the-oxidation-depth-matters-cu-and-hhfac"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Area-Selective Deposition",
+   "href": "chapters/05-asd.html",
+   "sections": [
+    {
+     "title": "Selectivity and saturation",
+     "href": "chapters/05-asd.html#sec-asd-selectivity"
+    },
+    {
+     "title": "Surface blocking groups",
+     "href": "chapters/05-asd.html#sec-asd-blocking"
+    },
+    {
+     "title": "Applications",
+     "href": "chapters/05-asd.html#sec-asd-applications"
+    }
+   ]
+  }
+ ]
+}
