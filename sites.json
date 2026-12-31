@@ -8,27 +8,33 @@
     "pages": [
       {
         "title": "People",
-        "current": "https://carleton.ca/barrylab/group-2/"
+        "current": "https://carleton.ca/barrylab/group-2/",
+        "path": "#people"
       },
       {
         "title": "Research",
-        "current": "https://carleton.ca/barrylab/research/"
+        "current": "https://carleton.ca/barrylab/research/",
+        "path": "research.html"
       },
       {
         "title": "Publications",
-        "current": "https://carleton.ca/barrylab/publications/"
+        "current": "https://carleton.ca/barrylab/publications/",
+        "path": "publications.html"
       },
       {
         "title": "Collaborators",
-        "current": "https://carleton.ca/barrylab/collaborators/"
+        "current": "https://carleton.ca/barrylab/collaborators/",
+        "path": "collaborators.html"
       },
       {
         "title": "Teaching",
-        "current": "https://carleton.ca/barrylab/teaching/"
+        "current": "https://carleton.ca/barrylab/teaching/",
+        "path": "teaching.html"
       },
       {
         "title": "Contact",
-        "current": "https://carleton.ca/barrylab/contact/"
+        "current": "https://carleton.ca/barrylab/contact/",
+        "path": "contact.html"
       }
     ]
   },
