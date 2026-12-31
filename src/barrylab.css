@@ -22,11 +22,13 @@ a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
 a:hover{text-decoration-thickness:3px}
 a:focus-visible,summary:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 
-/* Page: menu on the left behind a hairline, wordmark at top right, text on white */
-.bl-page{display:grid;grid-template-columns:270px minmax(0,1fr);grid-template-rows:auto 1fr auto;
-  grid-template-areas:"menu logo" "menu text" "menu foot";max-width:1180px;min-height:100vh;margin:auto}
-.bl-logo{grid-area:logo;padding:40px 40px 0;display:flex;justify-content:flex-end}
-.bl-logo img{display:block;width:280px;max-width:100%;height:auto}
+/* Header: white, across the whole window, wordmark at the left */
+.bl-logo{padding:26px 20px;border-bottom:1px solid var(--hair)}
+.bl-logo img{display:block;width:300px;max-width:100%;height:auto}
+
+/* Page: menu on the left behind a hairline, text on white beside it */
+.bl-page{display:grid;grid-template-columns:270px minmax(0,1fr);grid-template-rows:1fr auto;
+  grid-template-areas:"menu text" "menu foot";min-height:calc(100vh - 95px)}
 .bl-text{grid-area:text;padding:44px 40px 40px 48px}
 .bl-text>*{max-width:36em}
 .bl-text>*+*{margin-top:1.3em}
@@ -43,13 +45,21 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--red);outline-offse
 .bl-menu .plus{position:absolute;top:0;right:0;width:52px;height:44px}
 .bl-menu .plus::before,.bl-menu .plus::after{content:"";position:absolute;left:20px;top:20.5px;width:13px;height:3px;background:var(--grey-50)}
 .bl-menu .plus::after{transform:rotate(90deg)}
-.bl-menu details[open] .plus::after{display:none}
+.bl-menu details[open]>.plus::after,.bl-menu details[open]>summary>.plus::after{display:none}
 .bl-menu summary:hover .plus::before,.bl-menu summary:hover .plus::after,.bl-menu summary.plus:hover::before,.bl-menu summary.plus:hover::after{background:var(--black)}
 .bl-menu .in{padding:0 20px 12px;font-size:18px;line-height:1.3}
 .bl-menu .in li{display:flex;gap:8px;padding-block:5px}
 .bl-menu .in a{text-decoration-color:var(--grey-30)}
 .bl-menu .n{flex:none;width:1.3em}
 .bl-menu .note{display:block;padding:0 20px 8px;margin-top:-8px;font-size:16px;color:var(--grey-70)}
+
+/* Items inside a section, such as the books under Textbooks */
+.bl-menu .sub{padding-bottom:8px}
+.bl-menu .sub .name{padding:7px 52px 7px 34px;font-size:18px;font-weight:400;letter-spacing:0;text-transform:none}
+.bl-menu .sub .plus{height:38px}
+.bl-menu .sub .plus::before,.bl-menu .sub .plus::after{top:17.5px}
+.bl-menu .sub .in,.bl-menu .sub .note{padding-left:34px}
+.bl-menu .sub .in{font-size:17px}
 
 /* A list or quote set off by the red rule */
 .bl-rule{margin-left:48px;padding:16px 0 16px 32px;border-left:2px solid var(--red);font-style:italic}
@@ -59,8 +69,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--red);outline-offse
 
 @media(max-width:760px){
   .bl-page{display:block;min-height:0}
-  .bl-logo{padding:28px 20px 20px;justify-content:flex-start}
-  .bl-menu{border:solid var(--hair);border-width:1px 0;padding:8px 0}
+  .bl-menu{border:0 solid var(--hair);border-bottom-width:1px;padding:8px 0}
   .bl-text{padding:32px 20px}
   .bl-rule{margin-left:12px;padding-left:22px}
   .bl-foot{margin:0 20px}

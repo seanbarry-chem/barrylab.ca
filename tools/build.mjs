@@ -47,8 +47,18 @@ const item = s => {
     : `<details><summary>${label}${note}<span class="plus"></span></summary>${list}</details>`) + '</li>';
 };
 
+// Neighbouring sites with the same "section" share one menu item, open at first.
+const menu = [];
+for (const s of sites) {
+  const last = menu.at(-1);
+  if (s.section && last?.section === s.section) last.items.push(item(s));
+  else menu.push({ section: s.section, items: [item(s)] });
+}
+const row = m => !m.section ? m.items.join('')
+  : `<li class="top"><details open><summary><span class="name">${esc(m.section)}</span><span class="plus"></span></summary><ul class="sub">${m.items.join('')}</ul></details></li>`;
+
 const html = read('src/index.html')
-  .replace('<!--MENU-->', () => sites.map(item).join('\n'))
+  .replace('<!--MENU-->', () => menu.map(row).join('\n'))
   .replace('<!--YEAR-->', () => String(new Date().getFullYear()));
 fs.mkdirSync(new URL('_site/', root), { recursive: true });
 fs.writeFileSync(new URL('_site/index.html', root), html);

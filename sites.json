@@ -60,6 +60,7 @@
   {
     "id": "inorganic",
     "title": "Inorganic Chemistry",
+    "section": "Textbooks",
     "url": "https://inorganic.barrylab.ca",
     "status": "building",
     "index": "search.json"
@@ -67,6 +68,7 @@
   {
     "id": "alp",
     "title": "Atomic Layer Processing",
+    "section": "Textbooks",
     "url": "https://atomiclayerprocessing.ca",
     "status": "live",
     "index": "search.json"
@@ -74,6 +76,7 @@
   {
     "id": "organometallics",
     "title": "Organometallics",
+    "section": "Textbooks",
     "url": "https://organometallics.barrylab.ca",
     "status": "planned"
   }

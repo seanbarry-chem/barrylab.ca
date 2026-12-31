@@ -6,7 +6,7 @@ The front page of the Barry Lab sites: a menu of every site on the left, with th
 
 The menu is in `sites.json`, in the order it appears. The introduction is in `src/index.html`.
 
-- **Add a site:** copy an entry and change `id`, `title`, `url` and `status`. Nothing else is needed.
+- **Add a site:** copy an entry and change `id`, `title`, `url` and `status`. Add `section`, such as `"section": "Textbooks"`, to list it inside that menu item, and keep the sites of one section together in the file.
 - **Launch a site:** change its `status` from `building` to `live`. Its address and chapters become links. For entries in `pages`, also add a `path`, such as `"path": "people/"`.
 - **`status`** is `live`, `building` or `planned`.
 - **`index`: "search.json"** marks a Quarto book. Once it is live, its chapter list is read from the book at every build, so new chapters appear within a day. If the book can't be reached, the saved list in `catalog.json` is used.
