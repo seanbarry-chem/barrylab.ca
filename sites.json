@@ -23,8 +23,8 @@
     "id": "inorganic",
     "title": "Inorganic Chemistry",
     "section": "Textbooks",
-    "url": "https://inorganic.barrylab.ca",
-    "status": "building"
+    "url": "http://inorganic.barrylab.ca",
+    "status": "live"
   },
   {
     "id": "organometallics",
