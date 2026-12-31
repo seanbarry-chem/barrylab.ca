@@ -18,16 +18,14 @@
     "title": "Atomic Layer Processing",
     "section": "Textbooks",
     "url": "https://atomiclayerprocessing.ca",
-    "status": "live",
-    "index": "search.json"
+    "status": "live"
   },
   {
     "id": "inorganic",
     "title": "Inorganic Chemistry",
     "section": "Textbooks",
     "url": "https://inorganic.barrylab.ca",
-    "status": "building",
-    "index": "search.json"
+    "status": "building"
   },
   {
     "id": "organometallics",

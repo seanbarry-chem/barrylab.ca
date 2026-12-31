@@ -3,8 +3,6 @@ name: Build and publish
 on:
   push:
     branches: [main]
-  schedule:
-    - cron: "17 9 * * *" # daily, to pick up new textbook chapters
   workflow_dispatch:
 
 permissions:

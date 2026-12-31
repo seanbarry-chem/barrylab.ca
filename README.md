@@ -1,17 +1,14 @@
 # barrylab.ca
 
-The front page of the Barry Lab sites: a menu of every site on the left, with the group's introduction beside it. Plain HTML, built by one Node script with no packages. GitHub Pages rebuilds it on every push to `main` and once a day.
+The front page of the Barry Lab sites: a menu of every site on the left, with the group's introduction beside it. Plain HTML, built by one Node script with no packages. GitHub Pages rebuilds it on every push to `main`.
 
 ## Change what it shows
 
 The menu is in `sites.json`, in the order it appears. The introduction is in `src/index.html`.
 
 - **Add a site:** copy an entry and change `id`, `title`, `url` and `status`. Add `section`, such as `"section": "Textbooks"`, to list it inside that menu item, and keep the sites of one section together in the file.
-- **Launch a site:** change its `status` from `building` to `live`. Its address and chapters become links. Only textbooks have a pull-down list.
+- **Launch a site:** change its `status` from `building` to `live`. The menu then links to its new address.
 - **`status`** is `live`, `building` or `planned`.
-- **`index`: "search.json"** marks a Quarto book. Once it is live, its chapter list is read from the book at every build, so new chapters appear within a day. If the book can't be reached, the saved list in `catalog.json` is used.
-
-GitHub pauses the daily build after 60 days without a commit to this repository. Any push, or the Enable button under Actions, starts it again.
 
 ## Preview
 
