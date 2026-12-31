@@ -3,7 +3,6 @@
 <head>
 <meta charset="utf-8">
 <title>The Barry Lab</title>
-<meta name="claude:search" content="Front page for a chemistry lab's family of websites. Each site is a coloured layer in a stack, with its chapters or main pages listed, and a search box filters every chapter and section at once. A landing page, hub and table of contents.">
 <meta name="description" content="The Barry Lab at Carleton University: the research group, the nanofab, and free interactive textbooks on inorganic chemistry and atomic layer processing.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="canonical" href="https://barrylab.ca/">
@@ -12,40 +11,21 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;700&family=Roboto+Slab:wght@700&display=swap">
+<link rel="stylesheet" href="barrylab.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="hero">
-  <svg class="gas" viewBox="0 0 520 300" aria-hidden="true">
-    <defs>
-      <radialGradient id="m" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ff6a66"/><stop offset="1" stop-color="#e91c24"/></radialGradient>
-      <radialGradient id="l" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#6a6a6a"/><stop offset="1" stop-color="#1a1a1a"/></radialGradient>
-      <radialGradient id="h" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#bdbdbd"/></radialGradient>
-      <g id="mol"><path d="M0 0L-52-34M0 0L54-26M0 0L4 60" stroke="#4d4d4d" stroke-width="9"/>
-        <g fill="url(#h)"><circle cx="-74" cy="-26" r="12"/><circle cx="-60" cy="-58" r="12"/><circle cx="76" cy="-18" r="12"/><circle cx="62" cy="-52" r="12"/><circle cx="-16" cy="74" r="12"/><circle cx="26" cy="74" r="12"/></g>
-        <g fill="url(#l)"><circle cx="-52" cy="-34" r="20"/><circle cx="54" cy="-26" r="20"/><circle cx="4" cy="60" r="20"/></g>
-        <circle r="31" fill="url(#m)"/></g>
-    </defs>
-    <g class="m1"><use href="#mol" transform="translate(360 120) rotate(8)"/></g>
-    <g class="m2"><use href="#mol" transform="translate(135 175) rotate(-38) scale(.72)"/></g>
-    <g class="m3"><use href="#mol" transform="translate(232 52) rotate(70) scale(.42)"/></g>
-  </svg>
-  <div class="in">
-    <h1><img src="wordmark-light.svg" width="494" height="71" alt="Barry Lab"></h1>
-    <p class="lead">Atomic layer deposition and precursor chemistry at Carleton University. The research group, the nanofab and the free textbooks are all here.</p>
-    <form role="search" id="find">
-      <label for="q">Search every chapter and page</label>
-      <input id="q" type="search" autocomplete="off" placeholder="Try symmetry, ligand or etching">
-      <p id="count" role="status"></p>
-    </form>
-    <nav aria-label="Sections"><!--NAV--></nav>
-  </div>
+<header class="bl-header">
+  <p class="say ruled">Atomic layer deposition and precursor chemistry at Carleton University</p>
+  <h1><img src="logo-light.svg" width="378" height="274" alt="Barry Lab"></h1>
 </header>
 <main>
-<!--LAYERS-->
+<!--PANELS-->
 </main>
-<footer><div class="in"><p>© <!--YEAR--> The Barry Lab, <a href="https://carleton.ca/chemistry/">Department of Chemistry, Carleton University</a></p></div></footer>
-<script src="app.js"></script>
+<footer class="bl-footer">
+  <div class="end"><img src="wordmark-light.svg" width="494" height="71" alt=""></div>
+  <p>© <!--YEAR--> Barry Lab | <a href="https://carleton.ca/chemistry/">Department of Chemistry, Carleton University</a></p>
+</footer>
 </body>
 </html>

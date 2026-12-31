@@ -1,0 +1,37 @@
+/* Barry Lab shared styles, taken from the group's 2027 presentation template.
+   The master copy is brand/barrylab.css in the project files. Keep every site's copy the same. */
+:root{
+  --red:#e91c24;        /* the logo; otherwise one small accent at most */
+  --black:#000;
+  --grey-70:#464646;
+  --grey-50:#8c8c8c;
+  --grey-30:#b2b2b2;
+  --grey-10:#e6e6e6;
+  --white:#fff;
+  --head:"Roboto Slab",Rockwell,Georgia,serif;
+  --body:"Arial Narrow","Archivo Narrow","Liberation Sans Narrow",Arial,sans-serif;
+  --gutter:max(3vw,16px);
+}
+*{box-sizing:border-box;min-width:0}
+html{color-scheme:light}
+body{margin:0;background:var(--white);color:var(--black);font:19px/1.35 var(--body)}
+h1,h2,h3,p,ul,ol{margin:0}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.1}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:3px}
+a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+
+/* A heading sits flush left on a thin rule */
+.ruled{padding-bottom:8px;border-bottom:1px solid currentColor}
+
+/* Header: 5 cm of white, the statement on a rule that runs to the logo */
+.bl-header{height:5cm;padding:0 var(--gutter);display:flex;align-items:center;gap:20px}
+.bl-header .say{flex:1;font:700 clamp(17px,2.3vw,28px)/1.15 var(--head)}
+.bl-header h1{flex:none;margin:0}
+.bl-header h1 img{display:block;height:3.6cm;width:auto;max-width:36vw;object-fit:contain}
+
+/* Footer: small grey text under a rule that ends at the wordmark */
+.bl-footer{padding:26px var(--gutter) 22px;font-size:16px;color:var(--grey-70)}
+.bl-footer .end{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+.bl-footer .end::before{content:"";flex:1;border-top:2px solid var(--grey-70)}
+.bl-footer img{display:block;width:150px;height:auto}

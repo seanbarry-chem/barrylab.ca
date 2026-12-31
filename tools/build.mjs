@@ -27,40 +27,26 @@ for (const s of sites) {
 }
 fs.writeFileSync(new URL('catalog.json', root), JSON.stringify(catalog, null, 1) + '\n');
 
-// The row of atoms along a layer's top edge. How full the row is shows the status.
-const FILL = { live: '11111111', building: '11011010', planned: '00100000' };
-const atoms = s => {
-  const cells = [...FILL[s.status]].map((on, i) =>
-    `<circle cx="${i * 44 + 22}" cy="24" r="21" class="${on === '1' ? 'on' : 'off'}"/>` +
-    (on === '1' ? `<ellipse cx="${i * 44 + 16}" cy="14" rx="7" ry="4.5" class="shine" transform="rotate(-28 ${i * 44 + 16} 14)"/>` : '')).join('');
-  return `<svg class="atoms" aria-hidden="true" width="100%" height="24"><defs><pattern id="p-${s.id}" width="352" height="46" patternUnits="userSpaceOnUse">${cells}</pattern></defs><rect width="100%" height="24" fill="url(#p-${s.id})"/></svg>`;
-};
+const link = (href, text) => href ? `<a href="${esc(href)}">${text}</a>` : text;
 
-const link = (href, text, cls = '') => href ? `<a${cls} href="${esc(href)}">${text}</a>` : `<span${cls}>${text}</span>`;
-
-const layer = s => {
+const panel = s => {
   const live = s.status === 'live';
-  const at = href => live ? new URL(href, s.url + '/').href : '';
-  const host = new URL(s.url).host;
+  const at = path => new URL(path, s.url + '/').href;
   const chapters = (catalog[s.id] || []).map(c =>
-    `<li class="item"><span class="n">${c.n}</span><div>${link(at(c.href), esc(c.title), ' class="t"')}` +
-    `<ul class="secs" hidden>${c.sections.map(x => `<li hidden>${link(at(x.href), esc(x.title))}</li>`).join('')}</ul></div></li>`).join('');
+    `<li><span class="n">${c.n}</span><span>${link(live && at(c.href), esc(c.title))}</span></li>`).join('');
   const pages = (s.pages || []).map(p =>
-    `<li class="item"><div>${link(live && p.path ? at(p.path) : p.current, esc(p.title), ' class="t"')}</div></li>`).join('');
-  const go = live ? link(s.url, `Open ${host}`, ' class="go"')
-    : s.current ? link(s.current, 'Visit the current site', ' class="go"') : '';
-  return `<section class="layer ${s.id} ${s.status}" id="${s.id}">${atoms(s)}<div class="in">
-<div class="head"><h2>${esc(s.title)}</h2><p class="host">${host}</p><p class="status">${STATUS[s.status]}</p></div>
-<div class="body"><p class="about">${esc(s.about)}</p>${chapters ? `<ol class="list">${chapters}</ol>` : pages ? `<ul class="list">${pages}</ul>` : ''}${go}</div>
-</div></section>`;
+    `<li>${link(live && p.path ? at(p.path) : p.current, esc(p.title))}</li>`).join('');
+  return `<section class="panel" id="${s.id}">
+<h2 class="ruled">${link(live ? s.url : s.current, esc(s.title))}</h2>
+<p class="where">${new URL(s.url).host}${live ? '' : ' | ' + STATUS[s.status]}</p>
+<p class="about">${esc(s.about)}</p>
+${chapters ? `<ol class="list">${chapters}</ol>` : pages ? `<ul class="list pages">${pages}</ul>` : ''}</section>`;
 };
 
-const nav = sites.map(s => `<a href="#${s.id}">${esc(s.title)}</a>`).join('');
 const html = read('src/index.html')
-  .replace('<!--NAV-->', () => nav)
-  .replace('<!--LAYERS-->', () => sites.map(layer).join('\n'))
+  .replace('<!--PANELS-->', () => sites.map(panel).join('\n') + '\n<div class="a"></div><div class="b"></div><div class="c"></div>')
   .replace('<!--YEAR-->', () => String(new Date().getFullYear()));
 fs.mkdirSync(new URL('_site/', root), { recursive: true });
 fs.writeFileSync(new URL('_site/index.html', root), html);
-for (const f of ['style.css', 'app.js', 'wordmark-light.svg', 'icon.svg', 'favicon-32.png', 'apple-touch-icon.png']) fs.copyFileSync(new URL('src/' + f, root), new URL('_site/' + f, root));
-console.log(`built ${sites.length} layers`);
+for (const f of ['barrylab.css', 'style.css', 'logo-light.svg', 'wordmark-light.svg', 'icon.svg', 'favicon-32.png', 'apple-touch-icon.png']) fs.copyFileSync(new URL('src/' + f, root), new URL('_site/' + f, root));
+console.log(`built ${sites.length} panels`);
