@@ -1,18 +1,11 @@
 # barrylab.ca
 
-The front page of the Barry Lab sites: a menu of every site on the left, with the group's introduction beside it. Plain HTML, built by one Node script with no packages. GitHub Pages rebuilds it on every push to `main`.
+The landing page of the Barry Lab sites: the logo, then three frames that fade in. It is plain HTML and CSS in `src/`, with no build step. GitHub Pages publishes `src/` on every push to `main`.
 
-## Change what it shows
+- **Words and links:** `src/index.html`
+- **Layout and fade timing:** `src/landing.css`
 
-The menu is in `sites.json`, in the order it appears. The introduction is in `src/index.html`.
-
-- **Add a site:** copy an entry and change `id`, `title`, `url` and `status`. Add `section`, such as `"section": "Textbooks"`, to list it inside that menu item, and keep the sites of one section together in the file.
-- **Launch a site:** change its `status` from `building` to `live`. The menu then links to its new address.
-- **`status`** is `live`, `building` or `planned`.
-
-## Preview
-
-`node tools/build.mjs`, then open `_site/index.html`.
+To preview it, open `src/index.html` in a browser.
 
 ## First launch, in this order
 
@@ -28,8 +21,8 @@ Each other subdomain has its own repository, a custom domain set there first, th
 
 ## Shared look
 
-`src/barrylab.css` holds the whole look: the type, colours, menu, header and footer that every barrylab.ca site shares.
+`src/barrylab.css` holds the type, colours and menu that every barrylab.ca site shares. This page uses only its type and colours.
 
 ## Logo
 
-The wordmark and icons in `src/` are the shared Barry Lab brand files. Use them unchanged, and replace them on every barrylab.ca site together.
+The logo and icons in `src/` are the shared Barry Lab brand files. Use them unchanged, and replace them on every barrylab.ca site together.

@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <title>The Barry Lab</title>
-<meta name="description" content="The Barry Lab at Carleton University: the research group, the nanofab, and free interactive textbooks on inorganic chemistry and atomic layer processing.">
+<meta name="claude:search" content="Landing page for a chemistry lab. The lab's logo fades in at the top centre, followed by three framed links to the group's site, the nanofab and free online textbooks. White, black and grey with one red accent. A splash page or home page.">
+<meta name="description" content="The Barry Lab at Carleton University: group information, the nanofab, and free, interactive texts on atomic layer processing and inorganic chemistry.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="canonical" href="https://barrylab.ca/">
 <link rel="icon" href="favicon-32.png" sizes="32x32">
@@ -13,33 +14,34 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400;0,700;1,400&family=Roboto+Slab:wght@700&display=swap">
 <link rel="stylesheet" href="barrylab.css">
+<link rel="stylesheet" href="landing.css">
 </head>
 <body>
-<header class="bl-logo"><h1><img src="wordmark-light.svg" width="494" height="71" alt="Barry Lab"></h1></header>
-<div class="bl-page">
-<nav class="bl-menu" aria-label="Sites">
-<ul>
-<!--MENU-->
-</ul>
-</nav>
-<main class="bl-text">
-<p>We work in the field of atomic layer deposition (ALD), with key interests in the development of new ligands and precursor compounds.</p>
-<p>We study deposition processes from a mechanistic point of view and hope to bring fundamental chemical interpretation to gas and surface phase reactivity.</p>
-<h2>Key Words</h2>
-<ul class="bl-rule" style="list-style:none">
-<li>Metal Organic Synthesis</li>
-<li>Small Molecule Inhibitors</li>
-<li>N-heterocyclic carbenes</li>
-<li>Ligand and Precursor Design</li>
-<li>Work-Life Balance</li>
-<li>Thermal Characterization</li>
-<li>Chemical Vapour Deposition (CVD)</li>
-<li>Atomic Layer Deposition (ALD)</li>
-</ul>
-<p>We are low-key looking for interesting and cool graduate students and fourth-year Honours students.</p>
-<p><strong>We welcome everybody, except for those who do not welcome everybody.</strong></p>
-</main>
-<footer class="bl-foot"><p>© <!--YEAR--> Barry Lab | <a href="https://carleton.ca/chemistry/">Department of Chemistry, Carleton University</a></p></footer>
+<h1 class="fade"><img src="logo-light.svg" width="378" height="274" alt="Barry Lab"></h1>
+<main>
+<div class="frames">
+  <section class="frame fade">
+    <h2><a class="whole" href="https://group.barrylab.ca/">Group information</a></h2>
+    <p>People, research, publications and news</p>
+  </section>
+  <section class="frame fade">
+    <h2><a class="whole" href="http://nanofab.barrylab.ca/">The nanofab</a></h2>
+    <p>The facility, services, rates and contacts</p>
+  </section>
+  <section class="frame fade">
+    <h2>Free, interactive texts</h2>
+    <ul>
+      <li><a href="https://atomiclayerprocessing.ca/">Atomic Layer Processing</a></li>
+      <li><a href="https://inorganic.barrylab.ca/">Inorganic Chemistry</a></li>
+      <li>Organometallics <small>not yet written</small></li>
+    </ul>
+  </section>
 </div>
+<div class="intro fade">
+  <p>We work in the field of atomic layer deposition (ALD), with key interests in the development of new ligands and precursor compounds.</p>
+  <p><strong>We welcome everybody, except for those who do not welcome everybody.</strong></p>
+</div>
+</main>
+<footer class="fade"><p>Barry Lab | <a href="https://carleton.ca/chemistry/">Department of Chemistry, Carleton University</a></p></footer>
 </body>
 </html>
