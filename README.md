@@ -1,9 +1,10 @@
 # barrylab.ca
 
-The landing page of the Barry Lab sites: the logo, then three frames that fade in. It is plain HTML and CSS in `src/`, with no build step. GitHub Pages publishes `src/` on every push to `main`.
+The landing page of the Barry Lab sites: a photo of the lab window, with the logo and three links on the dark panel below it. It is plain HTML and CSS in `src/`, with no build step. GitHub Pages publishes `src/` on every push to `main`.
 
 - **Words and links:** `src/index.html`
 - **Layout and fade timing:** `src/landing.css`
+- **Photo:** `src/window.jpg`, and a half-size copy for phones, `src/window-small.jpg`
 
 To preview it, open `src/index.html` in a browser.
 

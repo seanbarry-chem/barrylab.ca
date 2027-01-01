@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>The Barry Lab</title>
-<meta name="claude:search" content="Landing page for a chemistry lab. The lab's logo fades in at the top centre, followed by three red boxes with white titles, linking to the group's site, the nanofab and free online textbooks. The textbook box opens to list the books. A splash page or home page.">
+<meta name="claude:search" content="Landing page for a chemistry lab, built around a photo of the lab's lettered window. Below the glass, on the dark painted panel, sit the logo and three links to the group's site, the nanofab and free online textbooks; the textbook link opens to list the books. A splash page or home page.">
 <meta name="description" content="The Barry Lab at Carleton University: group information, the nanofab, and free, interactive texts on atomic layer processing and inorganic chemistry.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="canonical" href="https://barrylab.ca/">
@@ -17,18 +17,21 @@
 <link rel="stylesheet" href="landing.css">
 </head>
 <body>
-<h1 class="fade"><img src="logo-light.svg" width="378" height="274" alt="Barry Lab"></h1>
-<main class="frames">
-  <h2 class="frame fade"><a href="https://group.barrylab.ca/">The Group</a></h2>
-  <h2 class="frame fade"><a href="https://nanofab.barrylab.ca/">The Nanofab</a></h2>
-  <details class="frame fade">
-    <summary><h2>Free, Interactive Texts</h2></summary>
-    <ul>
-      <li><a href="https://atomiclayerprocessing.ca/">Atomic Layer Processing</a></li>
-      <li><a href="https://inorganic.barrylab.ca/">Inorganic Chemistry</a></li>
-      <li>Organometallics (coming soon)</li>
-    </ul>
-  </details>
-</main>
+<img class="photo fade" src="window.jpg" srcset="window-small.jpg 1000w, window.jpg 2000w" sizes="100vw" width="2000" height="960" alt="The lab seen through its window, which is lettered #BarryLab: gas cylinders, white cabinets and a reactor">
+<div class="panel">
+  <h1 class="fade"><img src="logo-dark.svg" width="378" height="274" alt="Barry Lab"></h1>
+  <nav aria-label="Sites">
+    <h2 class="fade"><a href="https://group.barrylab.ca/">The Group</a></h2>
+    <h2 class="fade"><a href="https://nanofab.barrylab.ca/">The Nanofab</a></h2>
+    <details class="fade">
+      <summary><h2>Free, Interactive Texts</h2></summary>
+      <ul>
+        <li><a href="https://atomiclayerprocessing.ca/">Atomic Layer Processing</a></li>
+        <li><a href="https://inorganic.barrylab.ca/">Inorganic Chemistry</a></li>
+        <li><span>Organometallics (coming soon)</span></li>
+      </ul>
+    </details>
+  </nav>
+</div>
 </body>
 </html>
