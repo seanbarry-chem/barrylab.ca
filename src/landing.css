@@ -5,12 +5,12 @@ body{--panel:#171a1b;display:flex;flex-direction:column;min-height:100vh;backgro
   -webkit-mask:linear-gradient(#000 84%,transparent);mask:linear-gradient(#000 84%,transparent)}
 
 /* The links start 5.7vw above the photo's bottom edge: below the ledge, on the painted panel.
-   The logo is centred at the bottom of the window. */
+   The logo is centred at the bottom of the window, and shrinks when the window is too short for it. */
 .panel{position:relative;flex:1;display:flex;flex-direction:column;margin-top:-5.7vw;padding:0 10vw 18px}
 h1{margin:auto auto 0;padding-top:16px}
-h1 img{display:block;width:12.4vw;max-width:248px;height:auto}
+h1 img{display:block;width:clamp(90px,(100vh - 38.1vw - 64px)*1.379,min(12.4vw,248px));height:auto}
 nav{display:grid;grid-template-columns:repeat(3,1fr);gap:2.4vw}
-h2{font-size:clamp(20px,2vw,40px);font-variant-caps:small-caps;letter-spacing:.01em;white-space:nowrap}
+h2{font-size:clamp(18px,2vw,40px);font-variant-caps:small-caps;letter-spacing:.01em;white-space:nowrap}
 nav a,summary,li span{display:block;text-decoration:none}
 nav h2 a,summary{padding:14px 0 12px;border-top:4px solid var(--red);transition:background .2s,padding .2s;cursor:pointer}
 nav h2 a:hover,summary:hover,[open]>summary{background:var(--red);padding-inline:14px}
@@ -20,7 +20,7 @@ summary::-webkit-details-marker{display:none}
 
 /* The books open downwards, to the right of the logo */
 details{position:relative}
-details ul{position:absolute;left:0;right:0;top:100%;padding:10px 0;list-style:none;background:var(--panel);font-size:21px}
+details ul{position:absolute;left:0;right:0;top:100%;padding:10px 0;list-style:none;background:var(--panel);font-size:clamp(17px,1.9vw,21px)}
 li a,li span{padding:8px 14px}
 li a:hover{background:var(--red)}
 li span{color:var(--grey-30)}
@@ -36,12 +36,12 @@ li span{color:var(--grey-30)}
 }
 @keyframes fade{from{opacity:0}}
 
-@media(max-width:1000px){
+@media(max-width:899.98px){
   .photo{height:48vw}
   .panel{gap:44px;padding:20px 24px 32px;margin:0}
   h1{padding:0}
   h1 img{width:158px}
   nav{grid-template-columns:minmax(0,1fr);gap:14px}
   h2{font-size:27px}
-  details ul{position:static;background:none}
+  details ul{position:static;background:none;font-size:21px}
 }
