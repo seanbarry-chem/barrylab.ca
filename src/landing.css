@@ -1,45 +1,46 @@
 /* The landing page only. Shared type and colours are in barrylab.css.
    The photo spans the window, and its dark painted panel carries on down the page. */
-body{--panel:#171a1b;min-height:100vh;background:var(--panel);color:var(--white)}
-.photo{display:block;width:100%;height:clamp(42vw,100vh - 120px,48vw);object-fit:cover;object-position:bottom;
-  -webkit-mask:linear-gradient(#000 88%,transparent);mask:linear-gradient(#000 88%,transparent)}
+body{--panel:#171a1b;display:flex;flex-direction:column;min-height:100vh;background:var(--panel);color:var(--white)}
+.photo{display:block;flex:none;width:100%;height:clamp(41.4vw,100vh - 3.3vw - 104px,48vw);object-fit:cover;object-position:bottom;
+  -webkit-mask:linear-gradient(#000 84%,transparent);mask:linear-gradient(#000 84%,transparent)}
 
-/* The logo sits at the left, where the sloping ledge leaves the most room */
-.panel{position:relative;padding:0 4vw 28px 25vw;margin-top:-1.5vw}
-h1{position:absolute;left:4vw;bottom:34px}
-h1 img{display:block;width:16.5vw;max-width:330px;height:auto}
-nav{display:grid;grid-template-columns:1fr 1.15fr 1.75fr;gap:2.4vw}
-h2{font-size:clamp(21px,2.15vw,42px);font-variant-caps:small-caps;letter-spacing:.01em;white-space:nowrap}
+/* The links start 5.7vw above the photo's bottom edge: below the ledge, on the painted panel.
+   The logo is centred at the bottom of the window. */
+.panel{position:relative;flex:1;display:flex;flex-direction:column;margin-top:-5.7vw;padding:0 10vw 18px}
+h1{margin:auto auto 0;padding-top:16px}
+h1 img{display:block;width:12.4vw;max-width:248px;height:auto}
+nav{display:grid;grid-template-columns:repeat(3,1fr);gap:2.4vw}
+h2{font-size:clamp(20px,2vw,40px);font-variant-caps:small-caps;letter-spacing:.01em;white-space:nowrap}
 nav a,summary,li span{display:block;text-decoration:none}
-nav h2 a,summary{padding:18px 0 16px;border-top:4px solid var(--red);transition:background .2s,padding .2s;cursor:pointer}
+nav h2 a,summary{padding:14px 0 12px;border-top:4px solid var(--red);transition:background .2s,padding .2s;cursor:pointer}
 nav h2 a:hover,summary:hover,[open]>summary{background:var(--red);padding-inline:14px}
 nav a:focus-visible,summary:focus-visible{outline-color:var(--white)}
 summary{list-style:none}
 summary::-webkit-details-marker{display:none}
 
-/* The books open upwards, over the photo */
+/* The books open downwards, to the right of the logo */
 details{position:relative}
-details ul{position:absolute;left:0;right:0;bottom:100%;padding:10px 0;list-style:none;background:var(--panel);font-size:21px}
+details ul{position:absolute;left:0;right:0;top:100%;padding:10px 0;list-style:none;background:var(--panel);font-size:21px}
 li a,li span{padding:8px 14px}
 li a:hover{background:var(--red)}
 li span{color:var(--grey-30)}
 
-/* The photo first, then the logo, then the links one by one.
+/* The photo first, then the links one by one, then the logo.
    Without this animation, everything is simply there. */
 @media(prefers-reduced-motion:no-preference){
   .fade{animation:fade 1s ease-out backwards}
-  h1.fade{animation-delay:.8s}
-  nav>:nth-child(1){animation-delay:1.4s}
-  nav>:nth-child(2){animation-delay:1.8s}
-  nav>:nth-child(3){animation-delay:2.2s}
+  h1.fade{animation-delay:2s}
+  nav>:nth-child(1){animation-delay:.8s}
+  nav>:nth-child(2){animation-delay:1.2s}
+  nav>:nth-child(3){animation-delay:1.6s}
 }
 @keyframes fade{from{opacity:0}}
 
-@media(max-width:800px){
+@media(max-width:1000px){
   .photo{height:48vw}
-  .panel{display:flex;flex-direction:column;gap:44px;padding:20px 24px 40px;margin:0}
-  h1{position:static;order:2;align-self:center}
-  h1 img{width:210px}
+  .panel{gap:44px;padding:20px 24px 32px;margin:0}
+  h1{padding:0}
+  h1 img{width:158px}
   nav{grid-template-columns:minmax(0,1fr);gap:14px}
   h2{font-size:27px}
   details ul{position:static;background:none}
